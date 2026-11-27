@@ -1,0 +1,13 @@
+{
+  "name": "family-visit-coordination",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.1 <23"
+  },
+  "scripts": {
+    "start": "node src/partner.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

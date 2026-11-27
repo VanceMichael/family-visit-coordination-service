@@ -1,0 +1,32 @@
+[
+  {
+    "visit": "V1",
+    "version": 1,
+    "actor": "adult-a",
+    "confirmedAt": "2027-03-15T08:00:00Z"
+  },
+  {
+    "visit": "V1",
+    "version": 1,
+    "actor": "adult-b",
+    "confirmedAt": "2027-03-15T08:10:00Z"
+  },
+  {
+    "visit": "V1",
+    "version": 2,
+    "actor": "adult-a",
+    "confirmedAt": "2027-03-20T09:22:00Z"
+  },
+  {
+    "visit": "V2",
+    "version": 1,
+    "actor": "adult-a",
+    "confirmedAt": "2027-03-15T08:00:00Z"
+  },
+  {
+    "visit": "V2",
+    "version": 1,
+    "actor": "adult-b",
+    "confirmedAt": "2027-03-15T08:15:00Z"
+  }
+]

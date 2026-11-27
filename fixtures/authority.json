@@ -1,0 +1,65 @@
+[
+  {
+    "case": "CV-21",
+    "record": "DOC-1",
+    "actor": "adult-a",
+    "role": "first-side",
+    "scopes": [
+      "propose",
+      "consent",
+      "check-in"
+    ],
+    "from": "2027-03-03T00:00:00Z",
+    "until": null
+  },
+  {
+    "case": "CV-21",
+    "record": "DOC-1",
+    "actor": "adult-b",
+    "role": "other-side",
+    "scopes": [
+      "propose",
+      "consent",
+      "check-in"
+    ],
+    "from": "2027-03-03T00:00:00Z",
+    "until": null
+  },
+  {
+    "case": "CV-21",
+    "record": "DOC-1",
+    "actor": "agent-b",
+    "role": "proxy",
+    "scopes": [
+      "handoff"
+    ],
+    "from": "2027-03-05T00:00:00Z",
+    "until": null
+  },
+  {
+    "case": "CV-22",
+    "record": "DOC-2",
+    "actor": "adult-c",
+    "role": "first-side",
+    "scopes": [
+      "propose",
+      "consent",
+      "check-in"
+    ],
+    "from": "2027-03-03T00:00:00Z",
+    "until": null
+  },
+  {
+    "case": "CV-22",
+    "record": "DOC-2",
+    "actor": "adult-d",
+    "role": "other-side",
+    "scopes": [
+      "propose",
+      "consent",
+      "check-in"
+    ],
+    "from": "2027-03-03T00:00:00Z",
+    "until": null
+  }
+]

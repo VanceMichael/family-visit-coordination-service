@@ -1,0 +1,93 @@
+{
+  "feeds": {
+    "protection-register": [
+      {
+        "notice": "NT1",
+        "case": "CV-21",
+        "contactBetween": [
+          "adult-a",
+          "adult-b"
+        ],
+        "mode": "direct",
+        "receivedAt": "2027-03-20T09:20:00Z",
+        "effectiveAt": "2027-03-20T09:20:00Z",
+        "endsAt": "2027-03-23T00:00:00Z",
+        "state": "active"
+      },
+      {
+        "notice": "NT2",
+        "case": "CV-21",
+        "contactBetween": [
+          "adult-a",
+          "adult-b"
+        ],
+        "mode": "direct",
+        "receivedAt": "2027-03-21T15:30:00Z",
+        "effectiveAt": "2027-03-21T15:30:00Z",
+        "endsAt": null,
+        "state": "ended"
+      }
+    ],
+    "door-slips": [
+      {
+        "slip": "T1",
+        "visit": "V1",
+        "entrance": "S1-front",
+        "actor": "adult-a",
+        "action": "arrived",
+        "occurredAt": "2027-03-20T09:18:00Z",
+        "receivedAt": "2027-03-20T09:18:00Z"
+      },
+      {
+        "slip": "T3",
+        "visit": "V1",
+        "entrance": "S1-front",
+        "actor": "staff-1",
+        "action": "wait-separated",
+        "occurredAt": "2027-03-20T09:21:00Z",
+        "receivedAt": "2027-03-20T09:22:00Z"
+      },
+      {
+        "slip": "T2",
+        "visit": "V1",
+        "entrance": "S1-inner",
+        "actor": "adult-b",
+        "action": "handoff",
+        "occurredAt": "2027-03-20T09:21:00Z",
+        "receivedAt": "2027-03-20T10:03:00Z"
+      },
+      {
+        "slip": "T4",
+        "visit": "V2",
+        "entrance": "S3-right",
+        "actor": "agent-b",
+        "action": "arrived",
+        "occurredAt": "2027-03-20T09:58:00Z",
+        "receivedAt": "2027-03-20T09:58:00Z"
+      }
+    ]
+  },
+  "exchanges": [
+    {
+      "source": "desk",
+      "op": "status",
+      "ref": "V1",
+      "replies": [
+        {
+          "http": 200,
+          "body": {
+            "state": "waiting",
+            "slip": "T3"
+          }
+        },
+        {
+          "http": 200,
+          "body": {
+            "state": "additional-report",
+            "slip": "T2"
+          }
+        }
+      ]
+    }
+  ]
+}

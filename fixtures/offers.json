@@ -1,0 +1,58 @@
+[
+  {
+    "visit": "V1",
+    "case": "CV-21",
+    "version": 1,
+    "room": "R1",
+    "date": "2027-03-20",
+    "hours": [
+      "09:30",
+      "10:00"
+    ],
+    "supervision": "staff-1",
+    "transferMode": "direct",
+    "proxy": null
+  },
+  {
+    "visit": "V1",
+    "case": "CV-21",
+    "version": 2,
+    "room": "R1",
+    "date": "2027-03-20",
+    "hours": [
+      "09:30",
+      "10:00"
+    ],
+    "supervision": "staff-1",
+    "transferMode": "proxy",
+    "proxy": "agent-b"
+  },
+  {
+    "visit": "V2",
+    "case": "CV-21",
+    "version": 1,
+    "room": "R3",
+    "date": "2027-03-20",
+    "hours": [
+      "10:00",
+      "10:45"
+    ],
+    "supervision": "staff-3",
+    "transferMode": "proxy",
+    "proxy": "agent-b"
+  },
+  {
+    "visit": "V3",
+    "case": "CV-22",
+    "version": 1,
+    "room": "R2",
+    "date": "2027-03-20",
+    "hours": [
+      "09:45",
+      "10:30"
+    ],
+    "supervision": "staff-1",
+    "transferMode": "direct",
+    "proxy": null
+  }
+]

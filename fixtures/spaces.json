@@ -1,0 +1,58 @@
+[
+  {
+    "room": "R1",
+    "roomAvailable": [
+      "09:00",
+      "12:00"
+    ],
+    "firstEntrance": "S1-front",
+    "otherEntrance": "S1-inner",
+    "separate": true,
+    "supervisors": [
+      [
+        "staff-1",
+        "09:00",
+        "11:00"
+      ],
+      [
+        "staff-2",
+        "10:00",
+        "12:00"
+      ]
+    ]
+  },
+  {
+    "room": "R2",
+    "roomAvailable": [
+      "09:00",
+      "12:00"
+    ],
+    "firstEntrance": "S2",
+    "otherEntrance": "S2",
+    "separate": false,
+    "supervisors": [
+      [
+        "staff-1",
+        "09:00",
+        "11:00"
+      ]
+    ]
+  },
+  {
+    "room": "R3",
+    "roomAvailable": [
+      "09:00",
+      "12:00"
+    ],
+    "firstEntrance": "S3-left",
+    "otherEntrance": "S3-right",
+    "separate": true,
+    "supervisors": [
+      [
+        "staff-3",
+        "09:00",
+        "11:30"
+      ]
+    ]
+  }
+]
